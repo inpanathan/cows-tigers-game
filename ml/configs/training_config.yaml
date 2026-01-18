@@ -1,0 +1,63 @@
+# AlphaZero Training Configuration for Aadu Puli Attam
+
+training:
+  # Number of training iterations (self-play + train + evaluate cycles)
+  num_iterations: 100
+
+  # Number of self-play games per iteration
+  games_per_iteration: 100
+
+  # Number of training epochs on replay buffer per iteration
+  training_epochs: 10
+
+  # Batch size for training
+  batch_size: 256
+
+  # Learning rate for Adam optimizer
+  learning_rate: 0.001
+
+  # Weight decay (L2 regularization)
+  weight_decay: 0.0001
+
+mcts:
+  # Number of MCTS simulations per move
+  num_simulations: 800
+
+  # Exploration constant for UCB formula
+  c_puct: 1.5
+
+  # Temperature for action selection (higher = more exploration)
+  temperature: 1.0
+
+  # Move number after which temperature drops to 0 (deterministic)
+  temperature_drop_move: 10
+
+model:
+  # Hidden layer size
+  hidden_size: 256
+
+  # Number of residual blocks
+  num_res_blocks: 4
+
+evaluation:
+  # Number of games to evaluate new model vs best
+  eval_games: 20
+
+  # Win rate threshold to replace best model
+  eval_threshold: 0.55
+
+buffer:
+  # Maximum number of experiences in replay buffer
+  buffer_size: 100000
+
+checkpointing:
+  # Directory to save model checkpoints
+  checkpoint_dir: models
+
+  # Save checkpoint every N iterations
+  checkpoint_frequency: 5
+
+parallel:
+  # Number of parallel workers for self-play
+  # Set to 1 to disable parallel self-play
+  num_workers: 4

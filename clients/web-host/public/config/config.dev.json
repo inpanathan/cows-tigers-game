@@ -1,0 +1,13 @@
+{
+  "env": "dev",
+  "cdnBaseUrl": "",
+  "buildPath": "/Build",
+  "streamingAssetsPath": "/StreamingAssets",
+  "featureFlags": {
+    "showFps": false
+  },
+  "endpoints": {
+    "api": "http://localhost:8080"
+  }
+}
+

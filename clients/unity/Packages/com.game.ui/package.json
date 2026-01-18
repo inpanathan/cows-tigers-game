@@ -1,0 +1,9 @@
+{
+  "name": "com.game.ui",
+  "displayName": "Game UI",
+  "version": "0.0.1",
+  "unity": "2022.3",
+  "description": "Shared UI kit, themes, and localization assets.",
+  "dependencies": {}
+}
+

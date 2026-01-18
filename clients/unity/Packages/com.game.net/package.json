@@ -1,0 +1,9 @@
+{
+  "name": "com.game.net",
+  "displayName": "Game Networking",
+  "version": "0.0.1",
+  "unity": "2022.3",
+  "description": "Networking abstractions and backend API clients.",
+  "dependencies": {}
+}
+

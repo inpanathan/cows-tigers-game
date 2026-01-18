@@ -1,0 +1,10 @@
+{
+  "env": "prod",
+  "apiBaseUrl": "https://api.example.com",
+  "telemetryUrl": "https://telemetry.example.com",
+  "cdnBaseUrl": "https://cdn.example.com/game",
+  "featureFlags": {
+    "enableWebGLCompression": true
+  }
+}
+

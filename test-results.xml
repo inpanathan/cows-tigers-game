@@ -1,0 +1,479 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="58" result="Failed(Child)" total="58" passed="50" failed="8" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2025-12-28 09:10:05Z" end-time="2025-12-28 09:10:08Z" duration="2.9535456">
+  <test-suite type="TestSuite" id="1000" name="Aadu Puli Attam" fullname="Aadu Puli Attam" runstate="Runnable" testcasecount="58" result="Failed" site="Child" start-time="2025-12-28 09:10:05Z" end-time="2025-12-28 09:10:08Z" duration="2.953546" total="58" passed="50" failed="8" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1064" name="AaduPuliAttam.Tests.dll" fullname="/Users/vinpanathan/projects/game_project/clients/unity/Library/ScriptAssemblies/AaduPuliAttam.Tests.dll" runstate="Runnable" testcasecount="58" result="Failed" site="Child" start-time="2025-12-28 09:10:05Z" end-time="2025-12-28 09:10:08Z" duration="2.950474" total="58" passed="50" failed="8" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="81544" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1065" name="AaduPuliAttam" fullname="AaduPuliAttam" runstate="Runnable" testcasecount="58" result="Failed" site="Child" start-time="2025-12-28 09:10:05Z" end-time="2025-12-28 09:10:08Z" duration="2.950340" total="58" passed="50" failed="8" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1066" name="Tests" fullname="AaduPuliAttam.Tests" runstate="Runnable" testcasecount="58" result="Failed" site="Child" start-time="2025-12-28 09:10:05Z" end-time="2025-12-28 09:10:08Z" duration="2.950255" total="58" passed="50" failed="8" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestSuite" id="1068" name="AI" fullname="AaduPuliAttam.Tests.AI" runstate="Runnable" testcasecount="13" result="Failed" site="Child" start-time="2025-12-28 09:10:05Z" end-time="2025-12-28 09:10:07Z" duration="1.886828" total="13" passed="11" failed="2" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-suite type="TestFixture" id="1050" name="GameAITests" fullname="AaduPuliAttam.Tests.AI.GameAITests" classname="AaduPuliAttam.Tests.AI.GameAITests" runstate="Runnable" testcasecount="13" result="Failed" site="Child" start-time="2025-12-28 09:10:05Z" end-time="2025-12-28 09:10:07Z" duration="1.886382" total="13" passed="11" failed="2" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <failure>
+                <message><![CDATA[One or more child tests had errors]]></message>
+              </failure>
+              <test-case id="1061" name="AI_AlphaBetaPruning_ReducesNodesEvaluated" fullname="AaduPuliAttam.Tests.AI.GameAITests.AI_AlphaBetaPruning_ReducesNodesEvaluated" methodname="AI_AlphaBetaPruning_ReducesNodesEvaluated" classname="AaduPuliAttam.Tests.AI.GameAITests" runstate="Runnable" seed="614926245" result="Passed" start-time="2025-12-28 09:10:05Z" end-time="2025-12-28 09:10:05Z" duration="0.026383" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1054" name="AI_AvoidLosingMove_WhenPossible" fullname="AaduPuliAttam.Tests.AI.GameAITests.AI_AvoidLosingMove_WhenPossible" methodname="AI_AvoidLosingMove_WhenPossible" classname="AaduPuliAttam.Tests.AI.GameAITests" runstate="Runnable" seed="820783763" result="Passed" start-time="2025-12-28 09:10:05Z" end-time="2025-12-28 09:10:05Z" duration="0.000333" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1060" name="AI_CompleteGame_NoExceptions" fullname="AaduPuliAttam.Tests.AI.GameAITests.AI_CompleteGame_NoExceptions" methodname="AI_CompleteGame_NoExceptions" classname="AaduPuliAttam.Tests.AI.GameAITests" runstate="Runnable" seed="1976026016" result="Failed" start-time="2025-12-28 09:10:05Z" end-time="2025-12-28 09:10:05Z" duration="0.600557" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <failure>
+                  <message><![CDATA[  Game should finish within reasonable number of moves
+  Expected: less than 100
+  But was:  100
+]]></message>
+                  <stack-trace><![CDATA[at AaduPuliAttam.Tests.AI.GameAITests.AI_CompleteGame_NoExceptions () [0x00068] in /Users/vinpanathan/projects/game_project/clients/unity/Assets/Tests/AI/GameAITests.cs:172
+]]></stack-trace>
+                </failure>
+              </test-case>
+              <test-case id="1063" name="AI_DifferentDepths_AllReturnLegalMoves" fullname="AaduPuliAttam.Tests.AI.GameAITests.AI_DifferentDepths_AllReturnLegalMoves" methodname="AI_DifferentDepths_AllReturnLegalMoves" classname="AaduPuliAttam.Tests.AI.GameAITests" runstate="Runnable" seed="1023233107" result="Passed" start-time="2025-12-28 09:10:05Z" end-time="2025-12-28 09:10:06Z" duration="1.075460" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1051" name="AI_GetBestMove_ReturnsLegalMove" fullname="AaduPuliAttam.Tests.AI.GameAITests.AI_GetBestMove_ReturnsLegalMove" methodname="AI_GetBestMove_ReturnsLegalMove" classname="AaduPuliAttam.Tests.AI.GameAITests" runstate="Runnable" seed="372636743" result="Passed" start-time="2025-12-28 09:10:06Z" end-time="2025-12-28 09:10:06Z" duration="0.003338" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1059" name="AI_GoatAI_PlacementPhase_ReturnsPlacementMove" fullname="AaduPuliAttam.Tests.AI.GameAITests.AI_GoatAI_PlacementPhase_ReturnsPlacementMove" methodname="AI_GoatAI_PlacementPhase_ReturnsPlacementMove" classname="AaduPuliAttam.Tests.AI.GameAITests" runstate="Runnable" seed="649375123" result="Passed" start-time="2025-12-28 09:10:06Z" end-time="2025-12-28 09:10:06Z" duration="0.003822" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1062" name="AI_NoLegalMoves_HandlesGracefully" fullname="AaduPuliAttam.Tests.AI.GameAITests.AI_NoLegalMoves_HandlesGracefully" methodname="AI_NoLegalMoves_HandlesGracefully" classname="AaduPuliAttam.Tests.AI.GameAITests" runstate="Runnable" seed="757489584" result="Passed" start-time="2025-12-28 09:10:06Z" end-time="2025-12-28 09:10:06Z" duration="0.000432" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1056" name="AI_PerformanceTest_Depth3_Fast" fullname="AaduPuliAttam.Tests.AI.GameAITests.AI_PerformanceTest_Depth3_Fast" methodname="AI_PerformanceTest_Depth3_Fast" classname="AaduPuliAttam.Tests.AI.GameAITests" runstate="Runnable" seed="1812840692" result="Passed" start-time="2025-12-28 09:10:06Z" end-time="2025-12-28 09:10:06Z" duration="0.003477" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1055" name="AI_PerformanceTest_Depth5_CompletesInReasonableTime" fullname="AaduPuliAttam.Tests.AI.GameAITests.AI_PerformanceTest_Depth5_CompletesInReasonableTime" methodname="AI_PerformanceTest_Depth5_CompletesInReasonableTime" classname="AaduPuliAttam.Tests.AI.GameAITests" runstate="Runnable" seed="100278445" result="Passed" start-time="2025-12-28 09:10:06Z" end-time="2025-12-28 09:10:07Z" duration="0.159715" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1057" name="AI_SingleLegalMove_ReturnsQuickly" fullname="AaduPuliAttam.Tests.AI.GameAITests.AI_SingleLegalMove_ReturnsQuickly" methodname="AI_SingleLegalMove_ReturnsQuickly" classname="AaduPuliAttam.Tests.AI.GameAITests" runstate="Runnable" seed="1193727560" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.001641" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1052" name="AI_TigerAI_ReturnsLegalMove" fullname="AaduPuliAttam.Tests.AI.GameAITests.AI_TigerAI_ReturnsLegalMove" methodname="AI_TigerAI_ReturnsLegalMove" classname="AaduPuliAttam.Tests.AI.GameAITests" runstate="Runnable" seed="607956716" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.003698" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1058" name="AI_TigerCapture_PrefersCapture" fullname="AaduPuliAttam.Tests.AI.GameAITests.AI_TigerCapture_PrefersCapture" methodname="AI_TigerCapture_PrefersCapture" classname="AaduPuliAttam.Tests.AI.GameAITests" runstate="Runnable" seed="173282087" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.001948" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1053" name="AI_WinningPosition_SelectsWinningMove" fullname="AaduPuliAttam.Tests.AI.GameAITests.AI_WinningPosition_SelectsWinningMove" methodname="AI_WinningPosition_SelectsWinningMove" classname="AaduPuliAttam.Tests.AI.GameAITests" runstate="Runnable" seed="1666469610" result="Failed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000513" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <failure>
+                  <message><![CDATA[  AI should choose the winning capture move
+  Expected: True
+  But was:  False
+]]></message>
+                  <stack-trace><![CDATA[at AaduPuliAttam.Tests.AI.GameAITests.AI_WinningPosition_SelectsWinningMove () [0x0005f] in /Users/vinpanathan/projects/game_project/clients/unity/Assets/Tests/AI/GameAITests.cs:52
+]]></stack-trace>
+                </failure>
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1001" name="BasicTests" fullname="AaduPuliAttam.Tests.BasicTests" classname="AaduPuliAttam.Tests.BasicTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.001549" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1003" name="BasicMath_Works" fullname="AaduPuliAttam.Tests.BasicTests.BasicMath_Works" methodname="BasicMath_Works" classname="AaduPuliAttam.Tests.BasicTests" runstate="Runnable" seed="351398072" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000220" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1002" name="BasicTest_AlwaysPasses" fullname="AaduPuliAttam.Tests.BasicTests.BasicTest_AlwaysPasses" methodname="BasicTest_AlwaysPasses" classname="AaduPuliAttam.Tests.BasicTests" runstate="Runnable" seed="668453622" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000026" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1004" name="BoardTests" fullname="AaduPuliAttam.Tests.BoardTests" classname="AaduPuliAttam.Tests.BoardTests" runstate="Runnable" testcasecount="14" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.002718" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1010" name="Board_AreAdjacent_NonAdjacentPositions_ReturnsFalse" fullname="AaduPuliAttam.Tests.BoardTests.Board_AreAdjacent_NonAdjacentPositions_ReturnsFalse" methodname="Board_AreAdjacent_NonAdjacentPositions_ReturnsFalse" classname="AaduPuliAttam.Tests.BoardTests" runstate="Runnable" seed="95673272" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000426" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1009" name="Board_AreAdjacent_Position0And1_ReturnsTrue" fullname="AaduPuliAttam.Tests.BoardTests.Board_AreAdjacent_Position0And1_ReturnsTrue" methodname="Board_AreAdjacent_Position0And1_ReturnsTrue" classname="AaduPuliAttam.Tests.BoardTests" runstate="Runnable" seed="1950123079" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000047" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1017" name="Board_Clone_CreatesIndependentCopy" fullname="AaduPuliAttam.Tests.BoardTests.Board_Clone_CreatesIndependentCopy" methodname="Board_Clone_CreatesIndependentCopy" classname="AaduPuliAttam.Tests.BoardTests" runstate="Runnable" seed="1457476881" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000152" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1015" name="Board_CountPieces_CountsCorrectly" fullname="AaduPuliAttam.Tests.BoardTests.Board_CountPieces_CountsCorrectly" methodname="Board_CountPieces_CountsCorrectly" classname="AaduPuliAttam.Tests.BoardTests" runstate="Runnable" seed="654896098" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000064" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1011" name="Board_GetAdjacentPositions_Position0_ReturnsCorrectAdjacents" fullname="AaduPuliAttam.Tests.BoardTests.Board_GetAdjacentPositions_Position0_ReturnsCorrectAdjacents" methodname="Board_GetAdjacentPositions_Position0_ReturnsCorrectAdjacents" classname="AaduPuliAttam.Tests.BoardTests" runstate="Runnable" seed="22400072" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000325" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1012" name="Board_GetAdjacentPositions_Position14_ReturnsCorrectAdjacents" fullname="AaduPuliAttam.Tests.BoardTests.Board_GetAdjacentPositions_Position14_ReturnsCorrectAdjacents" methodname="Board_GetAdjacentPositions_Position14_ReturnsCorrectAdjacents" classname="AaduPuliAttam.Tests.BoardTests" runstate="Runnable" seed="1293492195" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000053" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1014" name="Board_GetMiddlePosition_NonJump_ReturnsNull" fullname="AaduPuliAttam.Tests.BoardTests.Board_GetMiddlePosition_NonJump_ReturnsNull" methodname="Board_GetMiddlePosition_NonJump_ReturnsNull" classname="AaduPuliAttam.Tests.BoardTests" runstate="Runnable" seed="1172348920" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000044" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1013" name="Board_GetMiddlePosition_ValidJump_ReturnsMiddle" fullname="AaduPuliAttam.Tests.BoardTests.Board_GetMiddlePosition_ValidJump_ReturnsMiddle" methodname="Board_GetMiddlePosition_ValidJump_ReturnsMiddle" classname="AaduPuliAttam.Tests.BoardTests" runstate="Runnable" seed="1674367547" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000050" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1016" name="Board_GetPositionsWithPiece_ReturnsCorrectPositions" fullname="AaduPuliAttam.Tests.BoardTests.Board_GetPositionsWithPiece_ReturnsCorrectPositions" methodname="Board_GetPositionsWithPiece_ReturnsCorrectPositions" classname="AaduPuliAttam.Tests.BoardTests" runstate="Runnable" seed="700245909" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000084" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1005" name="Board_Initialize_HasCorrectTotalPositions" fullname="AaduPuliAttam.Tests.BoardTests.Board_Initialize_HasCorrectTotalPositions" methodname="Board_Initialize_HasCorrectTotalPositions" classname="AaduPuliAttam.Tests.BoardTests" runstate="Runnable" seed="918526140" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000026" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1006" name="Board_InitializeStartingPosition_PlacesTigersCorrectly" fullname="AaduPuliAttam.Tests.BoardTests.Board_InitializeStartingPosition_PlacesTigersCorrectly" methodname="Board_InitializeStartingPosition_PlacesTigersCorrectly" classname="AaduPuliAttam.Tests.BoardTests" runstate="Runnable" seed="1904589220" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000074" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1008" name="Board_IsEmpty_ReturnsCorrectValue" fullname="AaduPuliAttam.Tests.BoardTests.Board_IsEmpty_ReturnsCorrectValue" methodname="Board_IsEmpty_ReturnsCorrectValue" classname="AaduPuliAttam.Tests.BoardTests" runstate="Runnable" seed="2086820883" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000042" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1007" name="Board_SetAndGetPiece_WorksCorrectly" fullname="AaduPuliAttam.Tests.BoardTests.Board_SetAndGetPiece_WorksCorrectly" methodname="Board_SetAndGetPiece_WorksCorrectly" classname="AaduPuliAttam.Tests.BoardTests" runstate="Runnable" seed="667360813" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000047" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1018" name="BoardPosition_Equality_WorksCorrectly" fullname="AaduPuliAttam.Tests.BoardTests.BoardPosition_Equality_WorksCorrectly" methodname="BoardPosition_Equality_WorksCorrectly" classname="AaduPuliAttam.Tests.BoardTests" runstate="Runnable" seed="1556282657" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000582" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1019" name="GameStateTests" fullname="AaduPuliAttam.Tests.GameStateTests" classname="AaduPuliAttam.Tests.GameStateTests" runstate="Runnable" testcasecount="20" result="Failed" site="Child" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.003933" total="20" passed="16" failed="4" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-case id="1026" name="GameState_ApplyMove_After15Goats_EntersMovingPhase" fullname="AaduPuliAttam.Tests.GameStateTests.GameState_ApplyMove_After15Goats_EntersMovingPhase" methodname="GameState_ApplyMove_After15Goats_EntersMovingPhase" classname="AaduPuliAttam.Tests.GameStateTests" runstate="Runnable" seed="1421732942" result="Failed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000431" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  Expected: 15
+  But was:  14
+]]></message>
+                <stack-trace><![CDATA[at AaduPuliAttam.Tests.GameStateTests.GameState_ApplyMove_After15Goats_EntersMovingPhase () [0x0004a] in /Users/vinpanathan/projects/game_project/clients/unity/Assets/Tests/GameStateTests.cs:85
+]]></stack-trace>
+              </failure>
+            </test-case>
+            <test-case id="1028" name="GameState_ApplyMove_InvalidMove_ReturnsFalse" fullname="AaduPuliAttam.Tests.GameStateTests.GameState_ApplyMove_InvalidMove_ReturnsFalse" methodname="GameState_ApplyMove_InvalidMove_ReturnsFalse" classname="AaduPuliAttam.Tests.GameStateTests" runstate="Runnable" seed="1012585770" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000044" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1024" name="GameState_ApplyMove_PlaceGoat_IncrementsGoatsPlaced" fullname="AaduPuliAttam.Tests.GameStateTests.GameState_ApplyMove_PlaceGoat_IncrementsGoatsPlaced" methodname="GameState_ApplyMove_PlaceGoat_IncrementsGoatsPlaced" classname="AaduPuliAttam.Tests.GameStateTests" runstate="Runnable" seed="923182227" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000062" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1025" name="GameState_ApplyMove_SwitchesPlayer" fullname="AaduPuliAttam.Tests.GameStateTests.GameState_ApplyMove_SwitchesPlayer" methodname="GameState_ApplyMove_SwitchesPlayer" classname="AaduPuliAttam.Tests.GameStateTests" runstate="Runnable" seed="1091485897" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000055" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1032" name="GameState_Clone_CreatesIndependentCopy" fullname="AaduPuliAttam.Tests.GameStateTests.GameState_Clone_CreatesIndependentCopy" methodname="GameState_Clone_CreatesIndependentCopy" classname="AaduPuliAttam.Tests.GameStateTests" runstate="Runnable" seed="642765140" result="Failed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000191" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  Expected: not equal to 1
+  But was:  1
+]]></message>
+                <stack-trace><![CDATA[at AaduPuliAttam.Tests.GameStateTests.GameState_Clone_CreatesIndependentCopy () [0x00049] in /Users/vinpanathan/projects/game_project/clients/unity/Assets/Tests/GameStateTests.cs:200
+]]></stack-trace>
+              </failure>
+            </test-case>
+            <test-case id="1036" name="GameState_GetLegalMoves_GameOver_ReturnsEmpty" fullname="AaduPuliAttam.Tests.GameStateTests.GameState_GetLegalMoves_GameOver_ReturnsEmpty" methodname="GameState_GetLegalMoves_GameOver_ReturnsEmpty" classname="AaduPuliAttam.Tests.GameStateTests" runstate="Runnable" seed="64178200" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000051" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1027" name="GameState_GetLegalMoves_MovingPhase_ReturnsAdjacentMoves" fullname="AaduPuliAttam.Tests.GameStateTests.GameState_GetLegalMoves_MovingPhase_ReturnsAdjacentMoves" methodname="GameState_GetLegalMoves_MovingPhase_ReturnsAdjacentMoves" classname="AaduPuliAttam.Tests.GameStateTests" runstate="Runnable" seed="2108328909" result="Failed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000346" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  Expected: Moving
+  But was:  PlacingGoats
+]]></message>
+                <stack-trace><![CDATA[at AaduPuliAttam.Tests.GameStateTests.GameState_GetLegalMoves_MovingPhase_ReturnsAdjacentMoves () [0x0000d] in /Users/vinpanathan/projects/game_project/clients/unity/Assets/Tests/GameStateTests.cs:97
+]]></stack-trace>
+              </failure>
+            </test-case>
+            <test-case id="1023" name="GameState_GetLegalMoves_PlacementPhase_ReturnsEmptyPositions" fullname="AaduPuliAttam.Tests.GameStateTests.GameState_GetLegalMoves_PlacementPhase_ReturnsEmptyPositions" methodname="GameState_GetLegalMoves_PlacementPhase_ReturnsEmptyPositions" classname="AaduPuliAttam.Tests.GameStateTests" runstate="Runnable" seed="2067662403" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000179" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1031" name="GameState_GoatWin_AllTigersBlocked" fullname="AaduPuliAttam.Tests.GameStateTests.GameState_GoatWin_AllTigersBlocked" methodname="GameState_GoatWin_AllTigersBlocked" classname="AaduPuliAttam.Tests.GameStateTests" runstate="Runnable" seed="2070402625" result="Failed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000153" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  Expected: 0
+  But was:  3
+]]></message>
+                <stack-trace><![CDATA[at AaduPuliAttam.Tests.GameStateTests.GameState_GoatWin_AllTigersBlocked () [0x000b4] in /Users/vinpanathan/projects/game_project/clients/unity/Assets/Tests/GameStateTests.cs:184
+]]></stack-trace>
+              </failure>
+            </test-case>
+            <test-case id="1022" name="GameState_Initialize_HasTigersOnBoard" fullname="AaduPuliAttam.Tests.GameStateTests.GameState_Initialize_HasTigersOnBoard" methodname="GameState_Initialize_HasTigersOnBoard" classname="AaduPuliAttam.Tests.GameStateTests" runstate="Runnable" seed="846726415" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000033" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1021" name="GameState_Initialize_StartsInPlacingPhase" fullname="AaduPuliAttam.Tests.GameStateTests.GameState_Initialize_StartsInPlacingPhase" methodname="GameState_Initialize_StartsInPlacingPhase" classname="AaduPuliAttam.Tests.GameStateTests" runstate="Runnable" seed="1017673556" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000030" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1020" name="GameState_Initialize_StartsWithGoatPlayer" fullname="AaduPuliAttam.Tests.GameStateTests.GameState_Initialize_StartsWithGoatPlayer" methodname="GameState_Initialize_StartsWithGoatPlayer" classname="AaduPuliAttam.Tests.GameStateTests" runstate="Runnable" seed="604612241" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000028" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1034" name="GameState_IsLegalMove_InvalidMove_ReturnsFalse" fullname="AaduPuliAttam.Tests.GameStateTests.GameState_IsLegalMove_InvalidMove_ReturnsFalse" methodname="GameState_IsLegalMove_InvalidMove_ReturnsFalse" classname="AaduPuliAttam.Tests.GameStateTests" runstate="Runnable" seed="1034505794" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000038" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1033" name="GameState_IsLegalMove_ValidMove_ReturnsTrue" fullname="AaduPuliAttam.Tests.GameStateTests.GameState_IsLegalMove_ValidMove_ReturnsTrue" methodname="GameState_IsLegalMove_ValidMove_ReturnsTrue" classname="AaduPuliAttam.Tests.GameStateTests" runstate="Runnable" seed="931201324" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000035" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1035" name="GameState_RegularMove_MovesCorrectly" fullname="AaduPuliAttam.Tests.GameStateTests.GameState_RegularMove_MovesCorrectly" methodname="GameState_RegularMove_MovesCorrectly" classname="AaduPuliAttam.Tests.GameStateTests" runstate="Runnable" seed="521986387" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000070" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1029" name="GameState_TigerCapture_RemovesGoatAndIncrementsCounter" fullname="AaduPuliAttam.Tests.GameStateTests.GameState_TigerCapture_RemovesGoatAndIncrementsCounter" methodname="GameState_TigerCapture_RemovesGoatAndIncrementsCounter" classname="AaduPuliAttam.Tests.GameStateTests" runstate="Runnable" seed="2006435974" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.001052" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1030" name="GameState_TigerWin_After5Captures" fullname="AaduPuliAttam.Tests.GameStateTests.GameState_TigerWin_After5Captures" methodname="GameState_TigerWin_After5Captures" classname="AaduPuliAttam.Tests.GameStateTests" runstate="Runnable" seed="1844715733" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000099" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1039" name="Move_Capture_CreatesCorrectMove" fullname="AaduPuliAttam.Tests.GameStateTests.Move_Capture_CreatesCorrectMove" methodname="Move_Capture_CreatesCorrectMove" classname="AaduPuliAttam.Tests.GameStateTests" runstate="Runnable" seed="1502393462" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000065" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1037" name="Move_Placement_CreatesCorrectMove" fullname="AaduPuliAttam.Tests.GameStateTests.Move_Placement_CreatesCorrectMove" methodname="Move_Placement_CreatesCorrectMove" classname="AaduPuliAttam.Tests.GameStateTests" runstate="Runnable" seed="1328659955" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000046" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1038" name="Move_Regular_CreatesCorrectMove" fullname="AaduPuliAttam.Tests.GameStateTests.Move_Regular_CreatesCorrectMove" methodname="Move_Regular_CreatesCorrectMove" classname="AaduPuliAttam.Tests.GameStateTests" runstate="Runnable" seed="1929197065" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:07Z" duration="0.000061" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestSuite" id="1067" name="Integration" fullname="AaduPuliAttam.Tests.Integration" runstate="Runnable" testcasecount="9" result="Failed" site="Child" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:08Z" duration="1.054947" total="9" passed="7" failed="2" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-suite type="TestFixture" id="1040" name="GameFlowTests" fullname="AaduPuliAttam.Tests.Integration.GameFlowTests" classname="AaduPuliAttam.Tests.Integration.GameFlowTests" runstate="Runnable" testcasecount="9" result="Failed" site="Child" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:08Z" duration="1.054780" total="9" passed="7" failed="2" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <failure>
+                <message><![CDATA[One or more child tests had errors]]></message>
+              </failure>
+              <test-case id="1042" name="FullGame_AIvsAI_CompletesToEnd" fullname="AaduPuliAttam.Tests.Integration.GameFlowTests.FullGame_AIvsAI_CompletesToEnd" methodname="FullGame_AIvsAI_CompletesToEnd" classname="AaduPuliAttam.Tests.Integration.GameFlowTests" runstate="Runnable" seed="1121666900" result="Passed" start-time="2025-12-28 09:10:07Z" end-time="2025-12-28 09:10:08Z" duration="0.978168" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1041" name="FullGame_PlacementToMovement_CompletesSuccessfully" fullname="AaduPuliAttam.Tests.Integration.GameFlowTests.FullGame_PlacementToMovement_CompletesSuccessfully" methodname="FullGame_PlacementToMovement_CompletesSuccessfully" classname="AaduPuliAttam.Tests.Integration.GameFlowTests" runstate="Runnable" seed="1777027430" result="Passed" start-time="2025-12-28 09:10:08Z" end-time="2025-12-28 09:10:08Z" duration="0.074169" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1044" name="GameFlow_AllGoatsPlaced_TransitionsToMoving" fullname="AaduPuliAttam.Tests.Integration.GameFlowTests.GameFlow_AllGoatsPlaced_TransitionsToMoving" methodname="GameFlow_AllGoatsPlaced_TransitionsToMoving" classname="AaduPuliAttam.Tests.Integration.GameFlowTests" runstate="Runnable" seed="363380109" result="Failed" start-time="2025-12-28 09:10:08Z" end-time="2025-12-28 09:10:08Z" duration="0.000334" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <failure>
+                  <message><![CDATA[  Expected: Moving
+  But was:  PlacingGoats
+]]></message>
+                  <stack-trace><![CDATA[at AaduPuliAttam.Tests.Integration.GameFlowTests.GameFlow_AllGoatsPlaced_TransitionsToMoving () [0x00059] in /Users/vinpanathan/projects/game_project/clients/unity/Assets/Tests/Integration/GameFlowTests.cs:110
+]]></stack-trace>
+                </failure>
+              </test-case>
+              <test-case id="1047" name="GameFlow_GoatWinCondition_NoTigerMoves" fullname="AaduPuliAttam.Tests.Integration.GameFlowTests.GameFlow_GoatWinCondition_NoTigerMoves" methodname="GameFlow_GoatWinCondition_NoTigerMoves" classname="AaduPuliAttam.Tests.Integration.GameFlowTests" runstate="Runnable" seed="1328950894" result="Passed" start-time="2025-12-28 09:10:08Z" end-time="2025-12-28 09:10:08Z" duration="0.000126" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1049" name="GameFlow_MultipleCaptures_TrackedCorrectly" fullname="AaduPuliAttam.Tests.Integration.GameFlowTests.GameFlow_MultipleCaptures_TrackedCorrectly" methodname="GameFlow_MultipleCaptures_TrackedCorrectly" classname="AaduPuliAttam.Tests.Integration.GameFlowTests" runstate="Runnable" seed="416884598" result="Failed" label="Error" start-time="2025-12-28 09:10:08Z" end-time="2025-12-28 09:10:08Z" duration="0.001006" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <failure>
+                  <message><![CDATA[System.ArgumentOutOfRangeException : Index was out of range. Must be non-negative and less than the size of the collection.
+Parameter name: index]]></message>
+                  <stack-trace><![CDATA[  at System.Collections.Generic.List`1[T].get_Item (System.Int32 index) [0x00009] in <032c206a1674455bacfc3546f1de5ef3>:0 
+  at AaduPuliAttam.Tests.Integration.GameFlowTests.GameFlow_MultipleCaptures_TrackedCorrectly () [0x00078] in /Users/vinpanathan/projects/game_project/clients/unity/Assets/Tests/Integration/GameFlowTests.cs:212 
+  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <032c206a1674455bacfc3546f1de5ef3>:0 ]]></stack-trace>
+                </failure>
+              </test-case>
+              <test-case id="1048" name="GameFlow_StateCloning_PreservesIndependence" fullname="AaduPuliAttam.Tests.Integration.GameFlowTests.GameFlow_StateCloning_PreservesIndependence" methodname="GameFlow_StateCloning_PreservesIndependence" classname="AaduPuliAttam.Tests.Integration.GameFlowTests" runstate="Runnable" seed="1160518286" result="Passed" start-time="2025-12-28 09:10:08Z" end-time="2025-12-28 09:10:08Z" duration="0.000101" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1043" name="GameFlow_TigerCaptureSequence_UpdatesStateCorrectly" fullname="AaduPuliAttam.Tests.Integration.GameFlowTests.GameFlow_TigerCaptureSequence_UpdatesStateCorrectly" methodname="GameFlow_TigerCaptureSequence_UpdatesStateCorrectly" classname="AaduPuliAttam.Tests.Integration.GameFlowTests" runstate="Runnable" seed="731149293" result="Passed" start-time="2025-12-28 09:10:08Z" end-time="2025-12-28 09:10:08Z" duration="0.000130" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1046" name="GameFlow_TigerWinCondition_TriggersCorrectly" fullname="AaduPuliAttam.Tests.Integration.GameFlowTests.GameFlow_TigerWinCondition_TriggersCorrectly" methodname="GameFlow_TigerWinCondition_TriggersCorrectly" classname="AaduPuliAttam.Tests.Integration.GameFlowTests" runstate="Runnable" seed="919619896" result="Passed" start-time="2025-12-28 09:10:08Z" end-time="2025-12-28 09:10:08Z" duration="0.000086" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1045" name="GameFlow_TurnAlternation_WorksCorrectly" fullname="AaduPuliAttam.Tests.Integration.GameFlowTests.GameFlow_TurnAlternation_WorksCorrectly" methodname="GameFlow_TurnAlternation_WorksCorrectly" classname="AaduPuliAttam.Tests.Integration.GameFlowTests" runstate="Runnable" seed="532095575" result="Passed" start-time="2025-12-28 09:10:08Z" end-time="2025-12-28 09:10:08Z" duration="0.000084" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: /Users/vinpanathan/projects/game_project/test-results.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,9 @@
+{
+  "name": "com.game.platform",
+  "displayName": "Game Platform Services",
+  "version": "0.0.1",
+  "unity": "2022.3",
+  "description": "Platform services: auth, telemetry, IAP wrappers, save sync, entitlements.",
+  "dependencies": {}
+}
+

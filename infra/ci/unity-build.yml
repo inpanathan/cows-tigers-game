@@ -1,0 +1,42 @@
+name: Unity Build Matrix
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        target: [WebGL, iOS, Android]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cache Unity Library
+        uses: actions/cache@v4
+        with:
+          path: clients/unity/Library
+          key: unity-lib-${{ matrix.target }}-${{ hashFiles('clients/unity/Packages/manifest.json') }}
+          restore-keys: |
+            unity-lib-${{ matrix.target }}-
+      - name: Unity Build
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+        run: |
+          echo "Invoke Unity batch mode here"
+          echo "Target: ${{ matrix.target }}"
+          # Example:
+          # /opt/unity/Editor/Unity -batchmode -nographics -quit \
+          #   -projectPath "$GITHUB_WORKSPACE/clients/unity" \
+          #   -buildTarget "${{ matrix.target }}" \
+          #   -executeMethod BuildScripts.PerformBuild
+      - name: Upload artifact
+        if: matrix.target == 'WebGL'
+        uses: actions/upload-artifact@v4
+        with:
+          name: webgl-build
+          path: build/webgl
+
