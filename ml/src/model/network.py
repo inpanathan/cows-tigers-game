@@ -130,16 +130,18 @@ class AaduPuliNetwork(nn.Module):
         """
         self.eval()
         with torch.no_grad():
-            x = torch.from_numpy(state_tensor).float().unsqueeze(0)
+            # Get model device
+            device = next(self.parameters()).device
+            x = torch.from_numpy(state_tensor).float().unsqueeze(0).to(device)
 
             mask = None
             if valid_action_mask is not None:
-                mask = torch.from_numpy(valid_action_mask).bool().unsqueeze(0)
+                mask = torch.from_numpy(valid_action_mask).bool().unsqueeze(0).to(device)
 
             log_policy, value = self.forward(x, mask)
 
-            # Convert log probs to probs
-            policy = torch.exp(log_policy).squeeze(0).numpy()
+            # Convert log probs to probs (move to CPU for numpy conversion)
+            policy = torch.exp(log_policy).squeeze(0).cpu().numpy()
             value = value.squeeze().item()
 
         return policy, value

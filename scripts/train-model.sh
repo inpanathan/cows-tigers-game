@@ -140,15 +140,6 @@ TOTAL_GAMES=$((ITERATIONS * GAMES))
 echo -e "${CYAN}Total self-play games: ${TOTAL_GAMES}${NC}"
 echo ""
 
-# Confirm before starting
-read -p "Start training? (y/n) " -n 1 -r
-echo
-if [[ ! $REPLY =~ ^[Yy]$ ]]; then
-    echo "Training cancelled."
-    exit 0
-fi
-
-echo ""
 echo -e "${GREEN}Starting training...${NC}"
 echo ""
 

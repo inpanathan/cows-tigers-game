@@ -237,7 +237,9 @@ class ParallelSelfPlay:
             return games
 
         # Use ProcessPoolExecutor for parallel generation
-        with ProcessPoolExecutor(max_workers=self.num_workers) as executor:
+        # Use 'spawn' context for CUDA compatibility (fork doesn't work with CUDA)
+        ctx = mp.get_context('spawn')
+        with ProcessPoolExecutor(max_workers=self.num_workers, mp_context=ctx) as executor:
             futures = [
                 executor.submit(
                     play_single_game_worker,
